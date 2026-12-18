@@ -1,0 +1,91 @@
+/* ==========================================================================
+   Subtle Winter Animations (Respecting prefers-reduced-motion)
+   ========================================================================== */
+
+@keyframes wwFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wwFloatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-10px) translateX(6px);
+  }
+}
+
+@keyframes wwSnowFall {
+  0% {
+    transform: translateY(-12vh) translateX(0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.75;
+  }
+  85% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateY(108vh) translateX(18px);
+    opacity: 0;
+  }
+}
+
+@keyframes wwSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ww-animate-enter {
+  animation: wwFadeUp 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ww-animate-float {
+  animation: wwFloatSlow 9s ease-in-out infinite;
+}
+
+.ww-spin {
+  animation: wwSpin 1s linear infinite;
+}
+
+.ww-snow-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.ww-snowflake {
+  position: absolute;
+  top: -20px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+  animation-name: wwSnowFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ww-animate-enter,
+  .ww-animate-float,
+  .ww-snowflake,
+  .ww-spin {
+    animation: none !important;
+  }
+
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}

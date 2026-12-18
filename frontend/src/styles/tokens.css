@@ -1,0 +1,88 @@
+/* ==========================================================================
+   WinterWay Design System Tokens
+   Strict palette: Powder Blue (#8DB9F0), Lavender White (#E9E8F8), Warm Sunset Peach (#F5B69E)
+   ========================================================================== */
+
+:root {
+  /* Official WinterWay Palette */
+  --ww-powder-blue: #8db9f0;
+  --ww-powder-blue-deep: #5e95dd;
+  --ww-powder-blue-soft: rgba(141, 185, 240, 0.24);
+  --ww-lavender-white: #e9e8f8;
+  --ww-lavender-soft: rgba(233, 232, 248, 0.62);
+  --ww-lavender-light: rgba(233, 232, 248, 0.82);
+  --ww-sunset-peach: #f5b69e;
+  --ww-sunset-peach-deep: #e28d6e;
+  --ww-sunset-peach-soft: rgba(245, 182, 158, 0.28);
+
+  /* Text & Neutrals */
+  --ww-ink-primary: #1a2942;
+  --ww-ink-secondary: #3b4c68;
+  --ww-ink-muted: #5f708d;
+  --ww-ink-on-dark: #ffffff;
+  --ww-ink-on-dark-muted: rgba(255, 255, 255, 0.84);
+
+  /* Glass Surfaces & Borders */
+  --ww-glass-bg: rgba(233, 232, 248, 0.56);
+  --ww-glass-bg-strong: rgba(233, 232, 248, 0.78);
+  --ww-glass-bg-subtle: rgba(233, 232, 248, 0.36);
+  --ww-glass-sidebar: rgba(120, 152, 206, 0.44);
+  --ww-glass-border: rgba(255, 255, 255, 0.58);
+  --ww-glass-border-subtle: rgba(255, 255, 255, 0.32);
+
+  /* Gradients matching reference imagery */
+  --ww-gradient-primary: linear-gradient(
+    90deg,
+    #8db9f0 0%,
+    #e9e8f8 48%,
+    #f5b69e 100%
+  );
+  --ww-gradient-primary-hover: linear-gradient(
+    90deg,
+    #7caee9 0%,
+    #e2e1f6 48%,
+    #f2a78b 100%
+  );
+  --ww-gradient-active-nav: linear-gradient(
+    90deg,
+    rgba(233, 232, 248, 0.92) 0%,
+    rgba(141, 185, 240, 0.75) 100%
+  );
+  --ww-gradient-peach-panel: linear-gradient(
+    135deg,
+    rgba(233, 232, 248, 0.68) 0%,
+    rgba(245, 182, 158, 0.42) 100%
+  );
+  --ww-gradient-blue-panel: linear-gradient(
+    135deg,
+    rgba(233, 232, 248, 0.7) 0%,
+    rgba(141, 185, 240, 0.38) 100%
+  );
+
+  /* Shadows */
+  --ww-shadow-sm: 0 4px 16px rgba(26, 41, 66, 0.08);
+  --ww-shadow-md: 0 10px 32px rgba(26, 41, 66, 0.12);
+  --ww-shadow-lg: 0 18px 48px rgba(26, 41, 66, 0.16);
+  --ww-shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+
+  /* Radii */
+  --ww-radius-sm: 10px;
+  --ww-radius-md: 16px;
+  --ww-radius-lg: 22px;
+  --ww-radius-xl: 28px;
+  --ww-radius-pill: 9999px;
+
+  /* Typography */
+  --ww-font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', sans-serif;
+
+  /* Spacing & Layout */
+  --ww-sidebar-width: 264px;
+  --ww-topbar-height: 70px;
+  --ww-blur-md: blur(18px);
+  --ww-blur-lg: blur(24px);
+
+  /* Transitions */
+  --ww-transition-fast: 160ms cubic-bezier(0.22, 1, 0.36, 1);
+  --ww-transition-base: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
