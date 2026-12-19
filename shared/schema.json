@@ -1,0 +1,33 @@
+{
+  "project": "WinterWay",
+  "version": "1.0.0",
+  "modes": ["fog", "snow", "combined"],
+  "travel_modes": ["car", "bus", "train"],
+  "risk_tiers": [
+    { "min": 0, "max": 24, "label": "Low", "color": "#22C55E" },
+    { "min": 25, "max": 49, "label": "Moderate", "color": "#EAB308" },
+    { "min": 50, "max": 74, "label": "High", "color": "#F97316" },
+    { "min": 75, "max": 100, "label": "Severe", "color": "#EF4444" }
+  ],
+  "hazard_categories": [
+    "Dense Fog",
+    "Black Ice",
+    "Snow Accumulation",
+    "Heavy Snowfall",
+    "Accident",
+    "Road Closure"
+  ],
+  "severity_levels": ["Low", "Moderate", "High", "Severe"],
+  "endpoints": {
+    "assess_route": "POST /api/assess-route",
+    "get_hazards": "GET /api/hazards",
+    "create_hazard": "POST /api/hazards",
+    "corroborate_hazard": "POST /api/hazards/{hazard_id}/corroborate",
+    "upload_media": "POST /api/uploads",
+    "emergency": "GET /api/emergency",
+    "weather": "GET /api/weather",
+    "assessments": "GET /api/assessments",
+    "vehicle": "GET/PUT /api/vehicle",
+    "settings": "GET/PUT /api/settings"
+  }
+}
